@@ -1,0 +1,7 @@
+version: '3.8'
+services:
+  cout-serveur:
+    build: .
+    container_name: cout-serveur-devops
+    volumes:
+      - ./:/app
