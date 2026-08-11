@@ -8,3 +8,10 @@ Ce script Python permet de calculer le coût d'utilisation d'un serveur en fonct
 ## Utilisation
 ```bash
 python cout_serveur.py
+# Backup-auto-DevOps
+
+Script Python qui sauvegarde automatiquement un dossier avec la date.
+
+## Comment lancer
+```bash
+docker-compose up
